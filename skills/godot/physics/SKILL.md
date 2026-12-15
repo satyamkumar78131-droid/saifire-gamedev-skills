@@ -1,6 +1,6 @@
 ---
 name: godot-physics
-description: No object pass-through: walls, sofa, table, bed, vehicles and props stay solid.
+description: "No object pass-through: walls, sofa, table, bed, vehicles and props stay solid."
 ---
 
 # Solid Physics (Godot 4.8)
