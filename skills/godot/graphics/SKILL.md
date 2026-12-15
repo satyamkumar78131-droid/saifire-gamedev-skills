@@ -1,6 +1,6 @@
 ---
 name: godot-graphics
-description: Ultra-looking Godot Mobile graphics without dropping quality: PBR, sky, shadows, ACES.
+description: "Ultra-looking Godot Mobile graphics without dropping quality: PBR, sky, shadows, ACES."
 ---
 
 # Mobile Graphics (Godot 4.8)
