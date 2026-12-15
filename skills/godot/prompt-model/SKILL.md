@@ -1,6 +1,6 @@
 ---
 name: godot-prompt-model
-description: One prompt makes a GLB model: car, house, tree, chair and more, with LODs.
+description: "One prompt makes a GLB model: car, house, tree, chair and more, with LODs."
 ---
 
 # Prompt to Model (Godot 4.8)
