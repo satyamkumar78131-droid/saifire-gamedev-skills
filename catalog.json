@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Character Movement",
+    "slug": "movement",
+    "description": "Walk, run, sprint, jump, crouch, prone, crawl and gun-carry movement with human physics.",
+    "tags": "CharacterBody3D, gravity, coyote time, jump buffer, momentum, foot IK, animation blend"
+  },
+  {
+    "name": "Solid Physics",
+    "slug": "physics",
+    "description": "No object pass-through: walls, sofa, table, bed, vehicles and props stay solid.",
+    "tags": "Collision layers/masks, StaticBody3D boxes, raycast tests, safe margin"
+  },
+  {
+    "name": "Mobile Graphics",
+    "slug": "graphics",
+    "description": "Ultra-looking Godot Mobile graphics without dropping quality: PBR, sky, shadows, ACES.",
+    "tags": "Mobile renderer, PBR clearcoat, MSAA, shadow distance, adaptive resolution"
+  },
+  {
+    "name": "Hollow Buildings",
+    "slug": "hollow-building",
+    "description": "Enterable houses with rooms, openable doors, windows and solid furniture.",
+    "tags": "Wall segments with door gaps, hinged doors, interior panorama texture"
+  },
+  {
+    "name": "Vehicle System",
+    "slug": "vehicle",
+    "description": "Enter, drive and exit car/bike without character or world disappearing.",
+    "tags": "Camera follow, seat anchor, steering, speedometer, exit placement"
+  },
+  {
+    "name": "Safe Zone",
+    "slug": "zone",
+    "description": "Battle-royale zone that warns first, then damages, never hides or sticks the player.",
+    "tags": "Boundary margin, warning tick, damage tick, visible watchdog"
+  },
+  {
+    "name": "Thunder Passage",
+    "slug": "thunder",
+    "description": "Dark clouds, lightning bolt, flash light and thunder sound, light on FPS.",
+    "tags": "MultiMesh clouds, bolt mesh, flash OmniLight, timed strikes"
+  },
+  {
+    "name": "Prompt to Model",
+    "slug": "prompt-model",
+    "description": "One prompt makes a GLB model: car, house, tree, chair and more, with LODs.",
+    "tags": "Blender procedural build, PBR materials, LOD0/1/2, colliders.json"
+  }
+]
